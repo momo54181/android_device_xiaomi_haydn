@@ -63,7 +63,7 @@ on init
 on boot
     setprop sys.usb.config adb
 
-on property:twrp.modules.loaded=true
+on property:hwservicemanager.ready=true
     # Load ADSP firmware for PMIC
     wait /sys/kernel/boot_adsp/boot
     write /sys/kernel/boot_adsp/boot 1

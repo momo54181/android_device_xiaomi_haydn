@@ -50,9 +50,8 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 		exit 1
 	fi
 
-	export FOX_USE_SPECIFIC_MAGISK_ZIP=~/Magisk/Magisk-v31.1.zip
-        export FOX_VANILLA_BUILD=1
-    	export FOX_ENABLE_APP_MANAGER=1
+    export FOX_VANILLA_BUILD=1
+    export FOX_ENABLE_APP_MANAGER=1
 	export FOX_VIRTUAL_AB_DEVICE=1
 	export FOX_RECOVERY_SYSTEM_PARTITION="/dev/block/mapper/system"
 	export FOX_RECOVERY_VENDOR_PARTITION="/dev/block/mapper/vendor"
@@ -63,14 +62,13 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export FOX_USE_LZ4_BINARY=1
 	export FOX_USE_ZSTD_BINARY=1
 	export FOX_USE_DATE_BINARY=1
-    	export FOX_DELETE_AROMAFM=1
 	export TARGET_DEVICE_ALT="haydnin,haydn,haydnpro"
 
 	export FOX_USE_FSCK_EROFS_BINARY=1
 	export FOX_USE_BUSYBOX_BINARY=1
 
 	# instruct magiskboot v24+ to always patch the vbmeta header when patching the recovery/boot image; do *not* remove!
-        export FOX_PATCH_VBMETA_FLAG="1"
+    export FOX_PATCH_VBMETA_FLAG="1"
 
 	# use the latest magiskboot binary
 	export FOX_USE_UPDATED_MAGISKBOOT=1
@@ -81,8 +79,16 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	# patchelf
 	export FOX_USE_PATCHELF_BINARY=1
     # For Android
-	export DECRYPT_PLATFORM_VERSION=14
+	export DECRYPT_PLATFORM_VERSION=12
 
+    #Flashlight
+	export OF_FLASHLIGHT_ENABLE=0
+	export OF_USE_GREEN_LED=0
+	#export OF_FL_PATH1="/sys/class/leds/led:led_torch_1"
+
+	#Momo5418
+	export OF_MAINTAINER="Momo5418"
+	export FOX_BUILD_TYPE="Unofficial-Stable"
 
 	# magisk to ramdisk
 	export FOX_MOVE_MAGISK_INSTALLER_TO_RAMDISK=1
