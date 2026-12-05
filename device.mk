@@ -28,7 +28,6 @@ PRODUCT_PACKAGES += \
     update_verifier \
     update_engine_sideload
 
-
 # SHIPPING API
 PRODUCT_SHIPPING_API_LEVEL := 30
 # VNDK API
