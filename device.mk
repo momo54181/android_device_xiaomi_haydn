@@ -36,6 +36,3 @@ PRODUCT_TARGET_VNDK_VERSION := 31
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
-# otacert
-PRODUCT_EXTRA_RECOVERY_KEYS += \
-    $(DEVICE_PATH)/security/miui_releasekey
