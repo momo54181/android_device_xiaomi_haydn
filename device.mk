@@ -20,7 +20,8 @@ PRODUCT_PACKAGES += \
     android.hardware.boot@1.1-service
 
 PRODUCT_PACKAGES += \
-    bootctrl.lahaina
+    bootctrl.xiaomi_sm8350.recovery \
+    android.hardware.boot@1.1-impl-qti.recovery
 
 PRODUCT_PACKAGES += \
     otapreopt_script \

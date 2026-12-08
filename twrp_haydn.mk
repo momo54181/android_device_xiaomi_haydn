@@ -21,7 +21,7 @@ $(call inherit-product, device/xiaomi/haydn/device.mk)
 PRODUCT_DEVICE := haydn
 PRODUCT_NAME := twrp_haydn
 PRODUCT_BRAND := Xiaomi
-PRODUCT_MODEL := M2012K11C
+PRODUCT_MODEL := Redmi K40 Pro
 PRODUCT_MANUFACTURER := Xiaomi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
