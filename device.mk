@@ -35,8 +35,12 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 # VNDK API
 PRODUCT_TARGET_VNDK_VERSION := 31
 
+# Soong namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH)
+
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
 # otacert
 PRODUCT_EXTRA_RECOVERY_KEYS += \
-    $(DEVICE_PATH)/security/miui_releasekey
+    device/xiaomi/haydn/security/miui_releasekey

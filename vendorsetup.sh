@@ -79,7 +79,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	# patchelf
 	export FOX_USE_PATCHELF_BINARY=1
     # For Android
-	export DECRYPT_PLATFORM_VERSION=12
+	export DECRYPT_PLATFORM_VERSION=17
 
     #Flashlight
 	export OF_FLASHLIGHT_ENABLE=0
